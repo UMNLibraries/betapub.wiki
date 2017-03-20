@@ -30,4 +30,5 @@ authors - string, indexed, stored, multivalue
 
 affiliateAuthors - string, not indexed, stored, multivalue
 
-affiliateAuthors_deptId - string, not indexed, stored, 
+affiliateAuthors_deptId - string, not indexed, stored, multivalue
+
