@@ -26,4 +26,6 @@ source - skip
 
 docTypeDescription - string, not indexed, stored, not multivalue
 
-authors - 
+authors - string, indexed, stored, multivalue
+
+affiliateAuthors - 
