@@ -1,6 +1,19 @@
 mpid - identifier, string, indexed, stored, not multivalue
+
 scopus_eid - string, indexed, stored, not multivalue
+
 scopus_pubid - string, indexed, stored, not multivalue
+
 pmid - string, indexed, stored, not multivalue
+
 doi - string, indexed, stored, not multivalue
-pubTitle - text, 
+
+pubTitleIndex - html smart text field, indexed, not stored, not multivalue
+
+pubTitleDisplay - text, not indexed, stored, not multivalue
+
+pubName - text, indexed, stored, not multivalue
+
+pageRange - string, stored, not multivalue
+
+pubDate - 
