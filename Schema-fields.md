@@ -16,4 +16,8 @@ pubName - text, indexed, stored, not multivalue
 
 pageRange - string, stored, not multivalue
 
-pubDate - 
+pubDate - string, indexed, stored, not multivalue
+
+volume - string, not indexed, stored, not multivalue
+
+citedbyCount - integer, not indexed, stored, not multivalue
