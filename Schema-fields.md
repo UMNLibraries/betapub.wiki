@@ -29,3 +29,5 @@ docTypeDescription - string, not indexed, stored, not multivalue
 authors - string, indexed, stored, multivalue
 
 affiliateAuthors - string, not indexed, stored, multivalue
+
+affiliateAuthors_deptId - string, not indexed, stored, 
