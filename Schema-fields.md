@@ -28,4 +28,4 @@ docTypeDescription - string, not indexed, stored, not multivalue
 
 authors - string, indexed, stored, multivalue
 
-affiliateAuthors - 
+affiliateAuthors - string, not indexed, stored, multivalue
