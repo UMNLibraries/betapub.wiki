@@ -36,7 +36,7 @@ affiliateAuthorsDeptId - string, not indexed, stored, multivalue
 
 affiliateAuthorsDeptName - ....
 
-general_search - 
+generalSearch - 
 
 spellings - 
 
