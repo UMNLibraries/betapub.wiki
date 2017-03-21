@@ -18,6 +18,8 @@ pageRange - string, stored, not multivalue
 
 pubDate - string, indexed, stored, not multivalue
 
+displayDate - string, indexed, stored, not multivalue
+
 volume - string, not indexed, stored, not multivalue
 
 citedbyCount - integer, not indexed, stored, not multivalue
