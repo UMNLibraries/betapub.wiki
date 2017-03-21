@@ -26,7 +26,7 @@ citedByCount - integer, not indexed, stored, not multivalue
 
 source - skip
 
-docTypeDescription - string, not indexed, stored, not multivalue
+docTypeDescription - string, indexed, stored, not multivalue
 
 authors - string, indexed, stored, multivalue
 
