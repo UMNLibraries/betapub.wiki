@@ -22,7 +22,7 @@ displayDate - string, indexed, stored, not multivalue
 
 volume - string, not indexed, stored, not multivalue
 
-citedbyCount - integer, not indexed, stored, not multivalue
+citedByCount - integer, not indexed, stored, not multivalue
 
 source - skip
 
